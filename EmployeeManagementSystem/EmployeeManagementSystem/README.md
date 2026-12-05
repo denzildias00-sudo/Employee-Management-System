@@ -1,5 +1,18 @@
 # Employee Management System
 
+2. Features
+- Add new employee records.
+- View all employee records.
+- Update existing employee details.
+- Delete employee records.
+- Search employees by name prefix.
+- Generate reports based on years of service.
+- Filter employees based on minimum salary.
+- Store employee information in MySQL.
+- Validate employee details.
+- Display employee information in a structured table.
+- Responsive user interface.
+
 A full-stack mini-project following the supplied specification:
 - Frontend: HTML5, Bootstrap 5, Vanilla JavaScript (`fetch()`)
 - Backend: Java 17, Spring Boot 3.3, Spring Web, Spring Data JPA, Bean Validation
