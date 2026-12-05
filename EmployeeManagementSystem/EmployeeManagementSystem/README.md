@@ -1,6 +1,9 @@
 # Employee Management System
 
-2. Features
+# Project Overviev
+The Employee Management System is a web-based application developed to manage employee records efficiently. It allows users to add new employees, view employee details, update existing records and delete employee information.
+
+# 2. Features
 - Add new employee records.
 - View all employee records.
 - Update existing employee details.
