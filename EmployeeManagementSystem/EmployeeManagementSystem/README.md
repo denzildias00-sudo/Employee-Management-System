@@ -18,9 +18,6 @@ The Employee Management System is a web-based application developed to manage em
 
 - # 4. Project Structure
 
-## Project Structure
-## Project Structure
-
 ```text
 EmployeeManagementSystem/
 │
