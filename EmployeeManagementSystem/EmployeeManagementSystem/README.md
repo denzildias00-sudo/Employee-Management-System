@@ -16,7 +16,7 @@ The Employee Management System is a web-based application developed to manage em
 - Display employee information in a structured table.
 - Responsive user interface.
 
-- ## Technologies Used
+ ## Technologies Used
 
 Frontend
    
@@ -45,7 +45,7 @@ Development Tools
 - GitHub
 - Railway 
 
-- ## Project Structure
+## Project Structure
 
 ```text
 EmployeeManagementSystem/
