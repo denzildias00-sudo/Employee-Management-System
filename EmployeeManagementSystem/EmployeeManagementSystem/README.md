@@ -16,6 +16,35 @@ The Employee Management System is a web-based application developed to manage em
 - Display employee information in a structured table.
 - Responsive user interface.
 
+- ## Technologies Used
+
+Frontend
+   
+  - HTML5 
+  - CSS3 
+  - JavaScript
+  
+Backend
+ 
+  - Java 17
+  - Spring Boot 3.3.0 .
+  - Spring Web 
+  - Spring Data JPA 
+  - Maven
+  
+Database
+- MySQL 
+- MySQL Connector/J
+  
+Development Tools
+
+- Eclipse IDE 
+- MySQL Workbench 
+- Postman
+- Git 
+- GitHub
+- Railway 
+
 - ## Project Structure
 
 ```text
