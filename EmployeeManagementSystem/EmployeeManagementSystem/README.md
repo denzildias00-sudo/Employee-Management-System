@@ -1,9 +1,9 @@
 # Employee Management System
 
-# 1. Project Overviev
+## Project Overviev
 The Employee Management System is a web-based application developed to manage employee records efficiently. It allows users to add new employees, view employee details, update existing records and delete employee information.
 
-# 2. Features
+## Features
 - Add new employee records.
 - View all employee records.
 - Update existing employee details.
@@ -16,7 +16,7 @@ The Employee Management System is a web-based application developed to manage em
 - Display employee information in a structured table.
 - Responsive user interface.
 
-- # 4. Project Structure
+- ## Project Structure
 
 ```text
 EmployeeManagementSystem/
@@ -75,7 +75,7 @@ A full-stack mini-project following the supplied specification:
 - Database: MySQL
 - Architecture: REST Controller -> Service -> Spring Data JPA Repository -> MySQL
 
-## 5. Database setup
+##  Database setup
 
 1. Open MySQL Workbench.
 2. Run `database/employee_db.sql`.
