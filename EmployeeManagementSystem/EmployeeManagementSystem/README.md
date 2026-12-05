@@ -18,7 +18,11 @@ The Employee Management System is a web-based application developed to manage em
 
 - # 4. Project Structure
 
-- EmployeeManagementSystem/
+## Project Structure
+## Project Structure
+
+```text
+EmployeeManagementSystem/
 │
 ├── src/
 │   └── main/
@@ -66,6 +70,7 @@ The Employee Management System is a web-based application developed to manage em
 ├── .gitignore
 │
 └── README.md
+```
 
 A full-stack mini-project following the supplied specification:
 - Frontend: HTML5, Bootstrap 5, Vanilla JavaScript (`fetch()`)
